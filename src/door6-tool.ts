@@ -1,5 +1,4 @@
-﻿import "dotenv/config";
-import OpenAI from "openai";
+﻿import OpenAI from "openai";
 
 const client = new OpenAI({
   baseURL: "https://router-api.0g.ai/v1",
